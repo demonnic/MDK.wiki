@@ -43,7 +43,7 @@ Which produces the following timergauge (the animated gif makes it look jerkier 
 
 ## Ok, but what's all that mean?
 
-Like with other Geyser style UI objects, the :new call for a TimerGauge takes a table of options which control the size, location, and behaviour of the object, and the parent which should hold the new object. In addition to all the usual properties and functions you get from Geyser.Gauge you also have the following new options for TimerGauge
+Like with other Geyser style UI objects, the :new call for a TimerGauge takes a table of options (which control the size, location, and behaviour of the object), and the parent which should hold the new object. In addition to all the usual properties and functions you get from Geyser.Gauge you also have the following new options for TimerGauge
 
 ```lua
 {
