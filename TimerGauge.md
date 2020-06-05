@@ -2,7 +2,7 @@
 
 TimerGauge is an animated cooldown timer of sorts. It is born of the work I did on [anitimers](https://github.com/demonnic/animatedtimers) and largely follows the same format, but this time I've written it as an extension to Geyser.Gauge
 
-## How to do use?
+## How do I use it?
 
 Here is an example that will work with the MDK example package included with each release.
 
