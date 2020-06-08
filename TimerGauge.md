@@ -46,11 +46,15 @@ Which produces the following timergauge (the animated gif makes it look jerkier 
 
 ## Ok, but what's all that mean?
 
-Like with other Geyser style UI objects, the :new call for a TimerGauge takes a table of options (which control the size, location, and behaviour of the object), and the parent which should hold the new object. In addition to all the usual properties and functions you get from Geyser.Gauge you also have the following new options for TimerGauge
+Like with other Geyser style UI objects, the :new call for a TimerGauge takes a table of options (which control the size, location, and behaviour of the object), and the parent which should hold the new object. In addition to all the usual properties and functions you get from Geyser.Gauge you also have the following new options for TimerGauge (updated list in [API docs](https://demonnic.github.io/mdk/current/modules/TimerGauge.html#new))
 
 ```lua
 {
   time = 10,               -- how long should the timer run for? No default, must be provided, cannot be 0
+
+  prefix = "",             -- text to put in front of the time on the gauge
+
+  suffic = "",             -- text to put after the time on the gauge
 
   timerCaption = "Test 1", -- Text added to the timergauge after the time, if shown. defaults to ""
 
@@ -77,11 +81,22 @@ Like with other Geyser style UI objects, the :new call for a TimerGauge takes a 
   autoShow = true,         -- should the timer show itself automatically when started/restarted? 
                            -- Defaults to true
 
+  timeFormat = "S.t",      -- What format to display the time in, if showTime is true. See 
+                           -- https://demonnic.github.io/mdk/alpha4/modules/TimerGauge.html#getTime
+                           -- for more information on formatting codes
+
   active = true,           -- should the timer start running right away? Defaults to true. 
                            -- Can also be queried to see if it is running.
 
   updateTime = "10",       -- the number of milliseconds to wait between updating the gauge fill and text. 
-                           -- Defaults to 10 
+                           -- Defaults to 10
+
+  manageContainer = false, -- If true, then when the timer stops (due to :stop being called or the time
+                           -- running out) and hides (due to autoHide being true, or calling :stop(true))
+                           -- it will remove itself from its container and add itself to the Geyser root window
+                           -- and the reverse is true for if the timer is restarted/started after, it will readd
+                           -- itself back to the container it autoremoved from. :hide2() and :show2() also
+                           -- respect the manageContainer property.
 }
 ```
 
