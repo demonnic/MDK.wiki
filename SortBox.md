@@ -4,7 +4,7 @@ SortBox is like an HBox or VBox, in that it can behave like either one based on 
 
 ## How do I use it?
 
-I'm glad you asked! The following code:
+I'm glad you asked! The following code works with the MDKExample reference package:
 ```lua
 local TimerGauge = require("MDKExample-1.timergauge")
 local SortBox = require("MDKExample-1.sortbox")
