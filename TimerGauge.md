@@ -10,7 +10,7 @@ For more information on Geyser gauges, please see
 Here is an example that will work with the MDK example package included with each release.
 
 ```lua
-local TimerGauge = require("MDKExample-1.timergauge")
+local TimerGauge = require("MDK-1.timergauge")
 local baseCss = [[
   border-width: 4px;
   border-radius: 7;
