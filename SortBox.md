@@ -6,8 +6,8 @@ SortBox is like an HBox or VBox, in that it can behave like either one based on 
 
 I'm glad you asked! The following code works with the MDKExample reference package:
 ```lua
-local TimerGauge = require("MDKExample-1.timergauge")
-local SortBox = require("MDKExample-1.sortbox")
+local TimerGauge = require("MDK-1.timergauge")
+local SortBox = require("MDK-1.sortbox")
 
 local baseCss = [[
   border-width: 4px;
