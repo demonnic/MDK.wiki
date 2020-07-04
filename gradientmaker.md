@@ -3,7 +3,7 @@ This module contains functions which create strings you can run through c/d/hech
 
 ## How do I use it?
 
-Check out the [API docs](https://demonnic.github.io/mdk/current/) for more info, but the following picture:
+Check out the [API docs](https://demonnic.github.io/mdk/current/modules/gradientmaker.html) for more info, but the following picture:
 
 [[https://demonnic.github.io/mdk/images/gmexample.png]]
 
