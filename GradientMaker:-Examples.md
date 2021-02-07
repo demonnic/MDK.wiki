@@ -1,16 +1,14 @@
-## What is it?
-This module contains functions which create strings you can run through c/d/hecho. 
-
-## How do I use it?
+## Make with the pretty colors coder man
 
 Check out the [API docs](https://demonnic.github.io/mdk/current/modules/gradientmaker.html) for more info, but the following picture:
 
 [[https://demonnic.github.io/mdk/images/gmexample.png]]
 
-Was created using the following code:
+Was created using the following code (sorry about the typo in butterfly):
+
 ```lua
 -- require the module. This will work with the mpackage released with the mdk
-local GM = require("MDK-1.gradientmaker")
+local GM = require("MDK.gradientmaker")
 
 -- store the string and gradients I am going to work with
 local myString = "  a luminescent butterly floats about lazily on brillant blue and lilac wings\n"
