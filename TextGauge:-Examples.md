@@ -89,4 +89,4 @@ tg2 = TextGauge:new({
 cecho(tg2:setValue(139).."\n")
 ```
 
-[[images/textGauge11.png]]
+[[images/textGauge12.png]]
