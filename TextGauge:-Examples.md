@@ -16,35 +16,59 @@ You can make it wider, using `tg:setWidth(40)`, then the cecho again
 
 [[images/textGauge2.png]]
 
-If you run cecho(tg:setValue(100) .. "\n") it reduces the size of the gauge itself to fit the extra number
+If you run `cecho(tg:setValue(100) .. "\n")` it reduces the size of the gauge itself to fit the extra number
 
 [[images/textGauge3.png]]
 
-You can visually show values greater than 100% by setting the overflowColor. First without the color set. using tg:setValue(123) for the next several examples
+You can visually show values greater than 100% by setting the overflowColor. First without the color set. using `tg:setValue(123)` for the next several examples
 
 [[images/textGauge4.png]]
 
-And then we tg:setOverflowColor("light_blue")
+And then we `tg:setOverflowColor("light_blue")`
 
 [[images/textGauge5.png]]
 
-You can use a different character for overflow as well. tg:setOverflowCharacter("#")
+You can use a different character for overflow as well. `tg:setOverflowCharacter("#")`
 
 [[images/textGauge6.png]]
 
-Let's be a bit playful. tg:setFillCharacter("$"), tg:setFillColor("dark_green"), cecho(tg:setValue(60).."\n")
+Let's be a bit playful. 
+
+```lua
+tg:setFillCharacter("$")
+tg:setFillColor("dark_green")
+cecho(tg:setValue(60).."\n")
+```
 
 [[images/textGauge7.png]]
 
-Continuing, how about tg:setEmptyCharacter("="), tg:setEmptyColor("yellow"), and cecho(tg:setValue(60).."\n")
+Continuing, how about 
+
+```lua
+tg:setEmptyCharacter("=")
+tg:setEmptyColor("yellow")
+cecho(tg:setValue(60).."\n")
+```
 
 [[images/textGauge8.png]]
 
-And now maybe tg:setPercentColor("cornflower_blue"), tg:setPercentSymbolColor("purple"), and cecho(tg:setValue(23).."\n")
+And now maybe 
+
+```lua
+tg:setPercentColor("cornflower_blue")
+tg:setPercentSymbolColor("purple")
+cecho(tg:setValue(23).."\n")
+```
 
 [[images/textGauge9.png]]
 
-You can turn off the numeric and % sign: tg:disableShowPercent() , tg:disableShowPercentSymbol(), cecho(tg:setValue(12).."\n")
+You can turn off the numeric and % sign: 
+
+```lua
+tg:disableShowPercent()
+tg:disableShowPercentSymbol()
+cecho(tg:setValue(12).."\n")
+```
 
 [[images/textGauge10.png]]
 
