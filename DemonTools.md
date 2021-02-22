@@ -6,36 +6,36 @@ That being said there are definitely a few categories things call into.
 ## Color related things
 
 These could almost be their own module at this point, but I'm loathe to pull them out. There are functions for converting the formats for cecho, decho, etc from one to another.
-For example, [ansi2cecho](https://demonnic.github.io/mdk/current/modules/DemonTools.html#ansi2cecho) takes ansi text and formats it for cecho.
+For example, [ansi2cecho](https://demonnic.github.io/mdk/current/modules/demontools.html#ansi2cecho) takes ansi text and formats it for cecho.
 Along the same lines there are:
 
-* [cecho2decho](https://demonnic.github.io/mdk/current/modules/DemonTools.html#cecho2decho)
-* [hecho2html](https://demonnic.github.io/mdk/current/modules/DemonTools.html#hecho2html)
+* [cecho2decho](https://demonnic.github.io/mdk/current/modules/demontools.html#cecho2decho)
+* [hecho2html](https://demonnic.github.io/mdk/current/modules/demontools.html#hecho2html)
 * etc
-* [append2decho](https://demonnic.github.io/mdk/current/modules/DemonTools.html#append2decho)
+* [append2decho](https://demonnic.github.io/mdk/current/modules/demontools.html#append2decho)
   * takes whatever you have copy()ed and returns it as decho.
-* [displayColors](https://demonnic.github.io/mdk/current/modules/DemonTools.html#displayColors)
+* [displayColors](https://demonnic.github.io/mdk/current/modules/demontools.html#displayColors)
   * like showColors but in my opinion better
-* [string2color](https://demonnic.github.io/mdk/current/modules/DemonTools.html#string2color)
+* [string2color](https://demonnic.github.io/mdk/current/modules/demontools.html#string2color)
   * takes a string and generates a color based on it. Will return the same color every time for the same string.
 * and many more.
 
 ## File functions
 
-* [exists](https://demonnic.github.io/mdk/current/modules/DemonTools.html#exists)
+* [exists](https://demonnic.github.io/mdk/current/modules/demontools.html#exists)
   * returns true if file or directory exists
-* [isDir](https://demonnic.github.io/mdk/current/modules/DemonTools.html#isDir)
-* [mkdir_p](https://demonnic.github.io/mdk/current/modules/DemonTools.html#mkdir_p)
+* [isDir](https://demonnic.github.io/mdk/current/modules/demontools.html#isDir)
+* [mkdir_p](https://demonnic.github.io/mdk/current/modules/demontools.html#mkdir_p)
 
 ## Misc crap
 
-* [milliToHuman](https://demonnic.github.io/mdk/current/modules/DemonTools.html#milliToHuman)
-* [isWindows](https://demonnic.github.io/mdk/current/modules/DemonTools.html#isWindows)
+* [milliToHuman](https://demonnic.github.io/mdk/current/modules/demontools.html#milliToHuman)
+* [isWindows](https://demonnic.github.io/mdk/current/modules/demontools.html#isWindows)
   * Are you running on windows OS? Pretty much what it says on the tin.
-* [scientific_round](https://demonnic.github.io/mdk/current/modules/DemonTools.html#scientific_round)
+* [scientific_round](https://demonnic.github.io/mdk/current/modules/demontools.html#scientific_round)
   * nerd
 * and more
 
 ## Examples
 
-The [API Docs](https://demonnic.github.io/mdk/current/modules/DemonTools.html) contain examples for most of the individual functions, and a complete list of what is available.
+The [API Docs](https://demonnic.github.io/mdk/current/modules/demontools.html) contain examples for most of the individual functions, and a complete list of what is available.
