@@ -1,6 +1,6 @@
 ## Huh?
 
-Well, one of the things I noticed while support Mudlet is that most people expected gauges to update on their own.
+Well, one of the things I noticed while supporting Mudlet is that most people expected gauges to update on their own.
 None of them have.
 
 ## UNTIL NOW

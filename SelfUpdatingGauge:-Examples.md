@@ -14,13 +14,16 @@ Likewise, if it's within a table such as demonnic.vitals.currentHealth, then you
 ## Enough navel gazing and contemplating the universe, show me the code
 
 ```lua
-local SUG = require("MDK.sug") --the following will watch "gmcp.Char.Vitals.hp" and "gmcp.Char.Vitals.maxhp" and update itself every 333 milliseconds
+-- the following will watch "gmcp.Char.Vitals.hp" and "gmcp.Char.Vitals.maxhp"
+-- and update itself every 250 milliseconds
+local SUG = require("MDK.sug")
 myGauge = SUG:new({
   name = "myGauge",
-  updateTime = 250, -- this timer will update every 250ms, or 4 times a second
-  textTemplate = "HP: |c/|m (|p%)" -- gauge will show "HP: 500/1000 (50%)" as the text if you had 500 current and 1000 max hp
-  currentVariable = "gmcp.Char.Vitals.hp", --if this is nil, it will use the defaultCurrent of 50
-  maxVariable = "gmcp.Char.Vitals.maxhp",  --if this is nil, it will use the defaultMax of 100.
   height = 50,
+  width = 200, -- everything up to here is standard Geyser.Gauge
+  updateTime = 250, -- this timer will update every 250ms, or 4 times a second
+  textTemplate = "HP: |c/|m (|p%)", -- gauge will show "HP: 500/1000 (50%)" as the text if you had 500 current and 1000 max hp
+  currentVariable = "gmcp.Char.Vitals.hp", --if gmcp.Char.Vitals.hp is nil or unreachable, it will use the defaultCurrent of 50
+  maxVariable = "gmcp.Char.Vitals.maxhp",  --if gmcp.Char.Vitals.maxhp is nil or unreachable, it will use the defaultMax of 100
 })
 ```
