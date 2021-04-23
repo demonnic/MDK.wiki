@@ -1,66 +1,54 @@
-<!DOCTYPE HTML PUBLIC '-//W3C//DTD HTML 4.01//EN' 'http://www.w3.org/TR/html4/strict.dtd'>
-<html>
- <head>
-  <meta http-equiv='content-type' content='text/html; charset=utf-8'>  <meta name='generator' content='Mudlet MUD Client version: 4.11.2'>
-  <title>Mudlet, main console extract from testprofile profile</title>
-  <style type='text/css'>
-   <!-- body { font-family: 'Inconsolata', 'Courier New', 'Monospace', 'Courier'; font-size: 100%; line-height: 1.125em; white-space: nowrap; color:rgb(255,255,255); background-color:rgb(0,0,0);}
-        span { white-space: pre-wrap; } -->
-  </style>
-  </head>
-  <body><div><span style="color: rgb(255,0,0); background: rgb(0,0,0); ">MasterMindSolver:</span><span style="color: rgb(192,192,192); background: rgb(0,0,0); "> </span><span style="color: rgb(0,255,0); background: rgb(0,0,0); ">6</span><span style="color: rgb(192,192,192); background: rgb(0,0,0); "> colors, </span><span style="color: rgb(0,255,0); background: rgb(0,0,0); ">4</span><span style="color: rgb(192,192,192); background: rgb(0,0,0); "> places </span><span style="color: rgb(0,255,0); background: rgb(0,0,0); ">10000</span><span style="color: rgb(192,192,192); background: rgb(0,0,0); "> tests</span><br>
-<span style="color: rgb(255,0,0); background: rgb(0,0,0); ">MasterMindSolver:</span><span style="color: rgb(192,192,192); background: rgb(0,0,0); "> Guesses: min </span><span style="color: rgb(0,255,0); background: rgb(0,0,0); ">3 </span><span style="color: rgb(160,32,240); background: rgb(0,0,0); ">| </span><span style="color: rgb(192,192,192); background: rgb(0,0,0); ">max </span><span style="color: rgb(0,255,0); background: rgb(0,0,0); ">7 </span><span style="color: rgb(160,32,240); background: rgb(0,0,0); ">| </span><span style="color: rgb(192,192,192); background: rgb(0,0,0); ">avg </span><span style="color: rgb(0,255,0); background: rgb(0,0,0); ">4.722</span><br>
-<span style="color: rgb(255,0,0); background: rgb(0,0,0); ">MasterMindSolver:</span><span style="color: rgb(192,192,192); background: rgb(0,0,0); "> Possible codes: </span><span style="color: rgb(0,255,0); background: rgb(0,0,0); ">1296 </span><br>
-<span style="color: rgb(255,0,0); background: rgb(0,0,0); ">MasterMindSolver:</span><span style="color: rgb(192,192,192); background: rgb(0,0,0); "> Tests/second: </span><span style="color: rgb(0,255,0); background: rgb(0,0,0); ">175.438</span><br>
-<span style="color: rgb(255,0,0); background: rgb(0,0,0); ">MasterMindSolver:</span><span style="color: rgb(192,192,192); background: rgb(0,0,0); "> duration (hh:mm:ss): </span><span style="color: rgb(0,255,0); background: rgb(0,0,0); ">00</span><span style="color: rgb(192,192,192); background: rgb(0,0,0); ">:</span><span style="color: rgb(0,255,0); background: rgb(0,0,0); ">00</span><span style="color: rgb(192,192,192); background: rgb(0,0,0); ">:</span><span style="color: rgb(0,255,0); background: rgb(0,0,0); ">57</span><br>
-<br>
-<br>
-<span style="color: rgb(255,0,0); background: rgb(0,0,0); ">MasterMindSolver:</span><span style="color: rgb(192,192,192); background: rgb(0,0,0); "> </span><span style="color: rgb(0,255,0); background: rgb(0,0,0); ">7</span><span style="color: rgb(192,192,192); background: rgb(0,0,0); "> colors, </span><span style="color: rgb(0,255,0); background: rgb(0,0,0); ">4</span><span style="color: rgb(192,192,192); background: rgb(0,0,0); "> places </span><span style="color: rgb(0,255,0); background: rgb(0,0,0); ">10000</span><span style="color: rgb(192,192,192); background: rgb(0,0,0); "> tests</span><br>
-<span style="color: rgb(255,0,0); background: rgb(0,0,0); ">MasterMindSolver:</span><span style="color: rgb(192,192,192); background: rgb(0,0,0); "> Guesses: min </span><span style="color: rgb(0,255,0); background: rgb(0,0,0); ">2 </span><span style="color: rgb(160,32,240); background: rgb(0,0,0); ">| </span><span style="color: rgb(192,192,192); background: rgb(0,0,0); ">max </span><span style="color: rgb(0,255,0); background: rgb(0,0,0); ">7 </span><span style="color: rgb(160,32,240); background: rgb(0,0,0); ">| </span><span style="color: rgb(192,192,192); background: rgb(0,0,0); ">avg </span><span style="color: rgb(0,255,0); background: rgb(0,0,0); ">5.0278</span><br>
-<span style="color: rgb(255,0,0); background: rgb(0,0,0); ">MasterMindSolver:</span><span style="color: rgb(192,192,192); background: rgb(0,0,0); "> Possible codes: </span><span style="color: rgb(0,255,0); background: rgb(0,0,0); ">2401 </span><br>
-<span style="color: rgb(255,0,0); background: rgb(0,0,0); ">MasterMindSolver:</span><span style="color: rgb(192,192,192); background: rgb(0,0,0); "> Tests/second: </span><span style="color: rgb(0,255,0); background: rgb(0,0,0); ">90.09</span><br>
-<span style="color: rgb(255,0,0); background: rgb(0,0,0); ">MasterMindSolver:</span><span style="color: rgb(192,192,192); background: rgb(0,0,0); "> duration (hh:mm:ss): </span><span style="color: rgb(0,255,0); background: rgb(0,0,0); ">00</span><span style="color: rgb(192,192,192); background: rgb(0,0,0); ">:</span><span style="color: rgb(0,255,0); background: rgb(0,0,0); ">01</span><span style="color: rgb(192,192,192); background: rgb(0,0,0); ">:</span><span style="color: rgb(0,255,0); background: rgb(0,0,0); ">51</span><br>
-<br>
-<br>
-<span style="color: rgb(255,0,0); background: rgb(0,0,0); ">MasterMindSolver:</span><span style="color: rgb(192,192,192); background: rgb(0,0,0); "> </span><span style="color: rgb(0,255,0); background: rgb(0,0,0); ">8</span><span style="color: rgb(192,192,192); background: rgb(0,0,0); "> colors, </span><span style="color: rgb(0,255,0); background: rgb(0,0,0); ">4</span><span style="color: rgb(192,192,192); background: rgb(0,0,0); "> places </span><span style="color: rgb(0,255,0); background: rgb(0,0,0); ">10000</span><span style="color: rgb(192,192,192); background: rgb(0,0,0); "> tests</span><br>
-<span style="color: rgb(255,0,0); background: rgb(0,0,0); ">MasterMindSolver:</span><span style="color: rgb(192,192,192); background: rgb(0,0,0); "> Guesses: min </span><span style="color: rgb(0,255,0); background: rgb(0,0,0); ">3 </span><span style="color: rgb(160,32,240); background: rgb(0,0,0); ">| </span><span style="color: rgb(192,192,192); background: rgb(0,0,0); ">max </span><span style="color: rgb(0,255,0); background: rgb(0,0,0); ">8 </span><span style="color: rgb(160,32,240); background: rgb(0,0,0); ">| </span><span style="color: rgb(192,192,192); background: rgb(0,0,0); ">avg </span><span style="color: rgb(0,255,0); background: rgb(0,0,0); ">5.5264</span><br>
-<span style="color: rgb(255,0,0); background: rgb(0,0,0); ">MasterMindSolver:</span><span style="color: rgb(192,192,192); background: rgb(0,0,0); "> Possible codes: </span><span style="color: rgb(0,255,0); background: rgb(0,0,0); ">4096 </span><br>
-<span style="color: rgb(255,0,0); background: rgb(0,0,0); ">MasterMindSolver:</span><span style="color: rgb(192,192,192); background: rgb(0,0,0); "> Tests/second: </span><span style="color: rgb(0,255,0); background: rgb(0,0,0); ">55.865</span><br>
-<span style="color: rgb(255,0,0); background: rgb(0,0,0); ">MasterMindSolver:</span><span style="color: rgb(192,192,192); background: rgb(0,0,0); "> duration (hh:mm:ss): </span><span style="color: rgb(0,255,0); background: rgb(0,0,0); ">00</span><span style="color: rgb(192,192,192); background: rgb(0,0,0); ">:</span><span style="color: rgb(0,255,0); background: rgb(0,0,0); ">02</span><span style="color: rgb(192,192,192); background: rgb(0,0,0); ">:</span><span style="color: rgb(0,255,0); background: rgb(0,0,0); ">59</span><br>
-<br>
-<br>
-<span style="color: rgb(255,0,0); background: rgb(0,0,0); ">MasterMindSolver:</span><span style="color: rgb(192,192,192); background: rgb(0,0,0); "> </span><span style="color: rgb(0,255,0); background: rgb(0,0,0); ">6</span><span style="color: rgb(192,192,192); background: rgb(0,0,0); "> colors, </span><span style="color: rgb(0,255,0); background: rgb(0,0,0); ">5</span><span style="color: rgb(192,192,192); background: rgb(0,0,0); "> places </span><span style="color: rgb(0,255,0); background: rgb(0,0,0); ">10000</span><span style="color: rgb(192,192,192); background: rgb(0,0,0); "> tests</span><br>
-<span style="color: rgb(255,0,0); background: rgb(0,0,0); ">MasterMindSolver:</span><span style="color: rgb(192,192,192); background: rgb(0,0,0); "> Guesses: min </span><span style="color: rgb(0,255,0); background: rgb(0,0,0); ">2 </span><span style="color: rgb(160,32,240); background: rgb(0,0,0); ">| </span><span style="color: rgb(192,192,192); background: rgb(0,0,0); ">max </span><span style="color: rgb(0,255,0); background: rgb(0,0,0); ">7 </span><span style="color: rgb(160,32,240); background: rgb(0,0,0); ">| </span><span style="color: rgb(192,192,192); background: rgb(0,0,0); ">avg </span><span style="color: rgb(0,255,0); background: rgb(0,0,0); ">5.0345</span><br>
-<span style="color: rgb(255,0,0); background: rgb(0,0,0); ">MasterMindSolver:</span><span style="color: rgb(192,192,192); background: rgb(0,0,0); "> Possible codes: </span><span style="color: rgb(0,255,0); background: rgb(0,0,0); ">7776 </span><br>
-<span style="color: rgb(255,0,0); background: rgb(0,0,0); ">MasterMindSolver:</span><span style="color: rgb(192,192,192); background: rgb(0,0,0); "> Tests/second: </span><span style="color: rgb(0,255,0); background: rgb(0,0,0); ">25.062</span><br>
-<span style="color: rgb(255,0,0); background: rgb(0,0,0); ">MasterMindSolver:</span><span style="color: rgb(192,192,192); background: rgb(0,0,0); "> duration (hh:mm:ss): </span><span style="color: rgb(0,255,0); background: rgb(0,0,0); ">00</span><span style="color: rgb(192,192,192); background: rgb(0,0,0); ">:</span><span style="color: rgb(0,255,0); background: rgb(0,0,0); ">06</span><span style="color: rgb(192,192,192); background: rgb(0,0,0); ">:</span><span style="color: rgb(0,255,0); background: rgb(0,0,0); ">39</span><br>
-<br>
-<br>
-<span style="color: rgb(255,0,0); background: rgb(0,0,0); ">MasterMindSolver:</span><span style="color: rgb(192,192,192); background: rgb(0,0,0); "> </span><span style="color: rgb(0,255,0); background: rgb(0,0,0); ">7</span><span style="color: rgb(192,192,192); background: rgb(0,0,0); "> colors, </span><span style="color: rgb(0,255,0); background: rgb(0,0,0); ">5</span><span style="color: rgb(192,192,192); background: rgb(0,0,0); "> places </span><span style="color: rgb(0,255,0); background: rgb(0,0,0); ">10000</span><span style="color: rgb(192,192,192); background: rgb(0,0,0); "> tests</span><br>
-<span style="color: rgb(255,0,0); background: rgb(0,0,0); ">MasterMindSolver:</span><span style="color: rgb(192,192,192); background: rgb(0,0,0); "> Guesses: min </span><span style="color: rgb(0,255,0); background: rgb(0,0,0); ">2 </span><span style="color: rgb(160,32,240); background: rgb(0,0,0); ">| </span><span style="color: rgb(192,192,192); background: rgb(0,0,0); ">max </span><span style="color: rgb(0,255,0); background: rgb(0,0,0); ">8 </span><span style="color: rgb(160,32,240); background: rgb(0,0,0); ">| </span><span style="color: rgb(192,192,192); background: rgb(0,0,0); ">avg </span><span style="color: rgb(0,255,0); background: rgb(0,0,0); ">5.4859</span><br>
-<span style="color: rgb(255,0,0); background: rgb(0,0,0); ">MasterMindSolver:</span><span style="color: rgb(192,192,192); background: rgb(0,0,0); "> Possible codes: </span><span style="color: rgb(0,255,0); background: rgb(0,0,0); ">16807 </span><br>
-<span style="color: rgb(255,0,0); background: rgb(0,0,0); ">MasterMindSolver:</span><span style="color: rgb(192,192,192); background: rgb(0,0,0); "> Tests/second: </span><span style="color: rgb(0,255,0); background: rgb(0,0,0); ">11.223</span><br>
-<span style="color: rgb(255,0,0); background: rgb(0,0,0); ">MasterMindSolver:</span><span style="color: rgb(192,192,192); background: rgb(0,0,0); "> duration (hh:mm:ss): </span><span style="color: rgb(0,255,0); background: rgb(0,0,0); ">00</span><span style="color: rgb(192,192,192); background: rgb(0,0,0); ">:</span><span style="color: rgb(0,255,0); background: rgb(0,0,0); ">14</span><span style="color: rgb(192,192,192); background: rgb(0,0,0); ">:</span><span style="color: rgb(0,255,0); background: rgb(0,0,0); ">51</span><br>
-<br>
-<br>
-<span style="color: rgb(255,0,0); background: rgb(0,0,0); ">MasterMindSolver:</span><span style="color: rgb(192,192,192); background: rgb(0,0,0); "> </span><span style="color: rgb(0,255,0); background: rgb(0,0,0); ">8</span><span style="color: rgb(192,192,192); background: rgb(0,0,0); "> colors, </span><span style="color: rgb(0,255,0); background: rgb(0,0,0); ">5</span><span style="color: rgb(192,192,192); background: rgb(0,0,0); "> places </span><span style="color: rgb(0,255,0); background: rgb(0,0,0); ">5000</span><span style="color: rgb(192,192,192); background: rgb(0,0,0); "> tests</span><br>
-<span style="color: rgb(255,0,0); background: rgb(0,0,0); ">MasterMindSolver:</span><span style="color: rgb(192,192,192); background: rgb(0,0,0); "> Guesses: min </span><span style="color: rgb(0,255,0); background: rgb(0,0,0); ">3 </span><span style="color: rgb(160,32,240); background: rgb(0,0,0); ">| </span><span style="color: rgb(192,192,192); background: rgb(0,0,0); ">max </span><span style="color: rgb(0,255,0); background: rgb(0,0,0); ">9 </span><span style="color: rgb(160,32,240); background: rgb(0,0,0); ">| </span><span style="color: rgb(192,192,192); background: rgb(0,0,0); ">avg </span><span style="color: rgb(0,255,0); background: rgb(0,0,0); ">5.9084</span><br>
-<span style="color: rgb(255,0,0); background: rgb(0,0,0); ">MasterMindSolver:</span><span style="color: rgb(192,192,192); background: rgb(0,0,0); "> Possible codes: </span><span style="color: rgb(0,255,0); background: rgb(0,0,0); ">32768 </span><br>
-<span style="color: rgb(255,0,0); background: rgb(0,0,0); ">MasterMindSolver:</span><span style="color: rgb(192,192,192); background: rgb(0,0,0); "> Tests/second: </span><span style="color: rgb(0,255,0); background: rgb(0,0,0); ">5.327</span><br>
-<span style="color: rgb(255,0,0); background: rgb(0,0,0); ">MasterMindSolver:</span><span style="color: rgb(192,192,192); background: rgb(0,0,0); "> duration (hh:mm:ss): </span><span style="color: rgb(0,255,0); background: rgb(0,0,0); ">00</span><span style="color: rgb(192,192,192); background: rgb(0,0,0); ">:</span><span style="color: rgb(0,255,0); background: rgb(0,0,0); ">15</span><span style="color: rgb(192,192,192); background: rgb(0,0,0); ">:</span><span style="color: rgb(0,255,0); background: rgb(0,0,0); ">38</span><br>
-<br>
-<br>
-<span style="color: rgb(255,0,0); background: rgb(0,0,0); ">MasterMindSolver:</span><span style="color: rgb(192,192,192); background: rgb(0,0,0); "> </span><span style="color: rgb(0,255,0); background: rgb(0,0,0); ">7</span><span style="color: rgb(192,192,192); background: rgb(0,0,0); "> colors, </span><span style="color: rgb(0,255,0); background: rgb(0,0,0); ">6</span><span style="color: rgb(192,192,192); background: rgb(0,0,0); "> places </span><span style="color: rgb(0,255,0); background: rgb(0,0,0); ">1000</span><span style="color: rgb(192,192,192); background: rgb(0,0,0); "> tests</span><br>
-<span style="color: rgb(255,0,0); background: rgb(0,0,0); ">MasterMindSolver:</span><span style="color: rgb(192,192,192); background: rgb(0,0,0); "> Guesses: min </span><span style="color: rgb(0,255,0); background: rgb(0,0,0); ">2 </span><span style="color: rgb(160,32,240); background: rgb(0,0,0); ">| </span><span style="color: rgb(192,192,192); background: rgb(0,0,0); ">max </span><span style="color: rgb(0,255,0); background: rgb(0,0,0); ">8 </span><span style="color: rgb(160,32,240); background: rgb(0,0,0); ">| </span><span style="color: rgb(192,192,192); background: rgb(0,0,0); ">avg </span><span style="color: rgb(0,255,0); background: rgb(0,0,0); ">5.919</span><br>
-<span style="color: rgb(255,0,0); background: rgb(0,0,0); ">MasterMindSolver:</span><span style="color: rgb(192,192,192); background: rgb(0,0,0); "> Possible codes: </span><span style="color: rgb(0,255,0); background: rgb(0,0,0); ">117649 </span><br>
-<span style="color: rgb(255,0,0); background: rgb(0,0,0); ">MasterMindSolver:</span><span style="color: rgb(192,192,192); background: rgb(0,0,0); "> Tests/second: </span><span style="color: rgb(0,255,0); background: rgb(0,0,0); ">1.337</span><br>
-<span style="color: rgb(255,0,0); background: rgb(0,0,0); ">MasterMindSolver:</span><span style="color: rgb(192,192,192); background: rgb(0,0,0); "> duration (hh:mm:ss): </span><span style="color: rgb(0,255,0); background: rgb(0,0,0); ">00</span><span style="color: rgb(192,192,192); background: rgb(0,0,0); ">:</span><span style="color: rgb(0,255,0); background: rgb(0,0,0); ">12</span><span style="color: rgb(192,192,192); background: rgb(0,0,0); ">:</span><span style="color: rgb(0,255,0); background: rgb(0,0,0); ">27</span><br>
-<br>
-<br>
-<span style="color: rgb(255,0,0); background: rgb(0,0,0); ">MasterMindSolver:</span><span style="color: rgb(192,192,192); background: rgb(0,0,0); "> </span><span style="color: rgb(0,255,0); background: rgb(0,0,0); ">8</span><span style="color: rgb(192,192,192); background: rgb(0,0,0); "> colors, </span><span style="color: rgb(0,255,0); background: rgb(0,0,0); ">6</span><span style="color: rgb(192,192,192); background: rgb(0,0,0); "> places </span><span style="color: rgb(0,255,0); background: rgb(0,0,0); ">500</span><span style="color: rgb(192,192,192); background: rgb(0,0,0); "> tests</span><br>
-<span style="color: rgb(255,0,0); background: rgb(0,0,0); ">MasterMindSolver:</span><span style="color: rgb(192,192,192); background: rgb(0,0,0); "> Guesses: min </span><span style="color: rgb(0,255,0); background: rgb(0,0,0); ">4 </span><span style="color: rgb(160,32,240); background: rgb(0,0,0); ">| </span><span style="color: rgb(192,192,192); background: rgb(0,0,0); ">max </span><span style="color: rgb(0,255,0); background: rgb(0,0,0); ">9 </span><span style="color: rgb(160,32,240); background: rgb(0,0,0); ">| </span><span style="color: rgb(192,192,192); background: rgb(0,0,0); ">avg </span><span style="color: rgb(0,255,0); background: rgb(0,0,0); ">6.4</span><br>
-<span style="color: rgb(255,0,0); background: rgb(0,0,0); ">MasterMindSolver:</span><span style="color: rgb(192,192,192); background: rgb(0,0,0); "> Possible codes: </span><span style="color: rgb(0,255,0); background: rgb(0,0,0); ">262144 </span><br>
-<span style="color: rgb(255,0,0); background: rgb(0,0,0); ">MasterMindSolver:</span><span style="color: rgb(192,192,192); background: rgb(0,0,0); "> Tests/second: </span><span style="color: rgb(0,255,0); background: rgb(0,0,0); ">0.562</span><br>
-<span style="color: rgb(255,0,0); background: rgb(0,0,0); ">MasterMindSolver:</span><span style="color: rgb(192,192,192); background: rgb(0,0,0); "> duration (hh:mm:ss): </span><span style="color: rgb(0,255,0); background: rgb(0,0,0); ">00</span><span style="color: rgb(192,192,192); background: rgb(0,0,0); ">:</span><span style="color: rgb(0,255,0); background: rgb(0,0,0); ">14</span><span style="color: rgb(192,192,192); background: rgb(0,0,0); ">:</span><span style="color: rgb(0,255,0); background: rgb(0,0,0); ">48</span><br>
- </div></body>
-</html>
+MasterMindSolver: 6 colors, 4 places 10000 tests\
+MasterMindSolver: Guesses: min 3 | max 7 | avg 4.722\
+MasterMindSolver: Possible codes: 1296 \
+MasterMindSolver: Tests/second: 175.438\
+MasterMindSolver: duration (hh:mm:ss): 00:00:57\
+
+
+MasterMindSolver: 7 colors, 4 places 10000 tests\
+MasterMindSolver: Guesses: min 2 | max 7 | avg 5.0278\
+MasterMindSolver: Possible codes: 2401 \
+MasterMindSolver: Tests/second: 90.09\
+MasterMindSolver: duration (hh:mm:ss): 00:01:51\
+
+
+MasterMindSolver: 8 colors, 4 places 10000 tests\
+MasterMindSolver: Guesses: min 3 | max 8 | avg 5.5264\
+MasterMindSolver: Possible codes: 4096 \
+MasterMindSolver: Tests/second: 55.865\
+MasterMindSolver: duration (hh:mm:ss): 00:02:59\
+
+
+MasterMindSolver: 6 colors, 5 places 10000 tests\
+MasterMindSolver: Guesses: min 2 | max 7 | avg 5.0345\
+MasterMindSolver: Possible codes: 7776 \
+MasterMindSolver: Tests/second: 25.062\
+MasterMindSolver: duration (hh:mm:ss): 00:06:39\
+
+
+MasterMindSolver: 7 colors, 5 places 10000 tests\
+MasterMindSolver: Guesses: min 2 | max 8 | avg 5.4859\
+MasterMindSolver: Possible codes: 16807 \
+MasterMindSolver: Tests/second: 11.223\
+MasterMindSolver: duration (hh:mm:ss): 00:14:51\
+
+
+MasterMindSolver: 8 colors, 5 places 5000 tests\
+MasterMindSolver: Guesses: min 3 | max 9 | avg 5.9084\
+MasterMindSolver: Possible codes: 32768 \
+MasterMindSolver: Tests/second: 5.327\
+MasterMindSolver: duration (hh:mm:ss): 00:15:38\
+
+
+MasterMindSolver: 7 colors, 6 places 1000 tests\
+MasterMindSolver: Guesses: min 2 | max 8 | avg 5.919\
+MasterMindSolver: Possible codes: 117649 \
+MasterMindSolver: Tests/second: 1.337\
+MasterMindSolver: duration (hh:mm:ss): 00:12:27\
+
+
+MasterMindSolver: 8 colors, 6 places 500 tests\
+MasterMindSolver: Guesses: min 4 | max 9 | avg 6.4\
+MasterMindSolver: Possible codes: 262144 \
+MasterMindSolver: Tests/second: 0.562\
+MasterMindSolver: duration (hh:mm:ss): 00:14:48\
