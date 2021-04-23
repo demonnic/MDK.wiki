@@ -1,3 +1,9 @@
+# Stats for nerds
+
+I ran this in Mudlet, but the wiki didn't like the colors and I thought it would be easier to read as text than an image.
+
+## The goods
+
 MasterMindSolver: 6 colors, 4 places 10000 tests\
 MasterMindSolver: Guesses: min 3 | max 7 | avg 4.722\
 MasterMindSolver: Possible codes: 1296 \
