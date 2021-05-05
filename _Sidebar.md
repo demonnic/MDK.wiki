@@ -15,6 +15,8 @@
   * [GradientMaker](./GradientMaker)
     * [Examples](./GradientMaker%3A-Examples)
   * [LoggingConsole](./LoggingConsole)
+  * [Loginator](./Loginator)
+    * [Examples](./Loginator%3A-Examples)
   * [MasterMindSolver](./MasterMindSolver)
     * [Benchmarks](./MasterMindSolver%3A-Benchmarks)
     * [Examples](./MasterMindSolver%3A-Examples)

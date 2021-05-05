@@ -1,0 +1,66 @@
+## Some conventions
+
+For each example below, I will send the same four log entries.
+
+```lua
+  log:error("Something is seriously broken!")
+  log:warn("Things are minorly borked")
+  log:info("You might want to know this")
+  log:debug("Oh god you're digging deep aren't you?!")
+```
+
+So I will only include the code to create the logger with each example, and a screenshot of the html log generated. At the end I will include a couple of ansi and plaintext examples, but they do not have as much to configure.
+
+## Examples
+
+### Halloween logger
+
+```lua
+local log = loginator:new({ 
+  name = "ExampleLogger",
+  level = "debug",
+  bgColor = "orange",
+  fgColor = "black",
+  levelColors = {
+    warn = "blue"
+  }
+})
+```
+
+[[images/halloween-loginator.png]]
+
+### Light Mode
+
+```lua
+local log = loginator:new({ 
+  name = "ExampleLogger",
+  level = "debug",
+  bgColor = "white",
+  fgColor = "black",
+})
+```
+
+[[images/lightmode-loginator.png]]
+
+### Less eye searing light mode
+
+bgColor and fgColor are html colors, and are written to the header of the file when the file is first created. This means changes to this will not take effect in files which are already started.
+
+levelColors should be c/d/hecho colors (foreground only, no background)
+
+```lua
+local log = loginator:new({ 
+  name = "ExampleLogger",
+  level = "debug",
+  bgColor = "lightgrey",
+  fgColor = "black",
+  levelColors = {
+    error = "firebrick",
+    warn = "blue",
+    info = "brown",
+    debug = "DarkGreen"
+  }
+})
+```
+
+[[images/less-eye-searing-lightmode-loginator.png]]
