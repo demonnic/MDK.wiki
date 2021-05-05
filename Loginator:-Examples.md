@@ -64,3 +64,45 @@ local log = loginator:new({
 ```
 
 [[images/less-eye-searing-lightmode-loginator.png]]
+
+### Bog standard
+
+Level is set to debug so all the messages are written. Besides that and the name everything else is default. This is how I see myself using it most of the time, though probably at 'warn' level.
+
+
+```lua
+local log = loginator:new({ 
+  name = "ExampleLogger",
+  level = "debug",
+})
+```
+
+[[images/bogstandard-loginator.png]]
+
+### Ansi text format
+
+This is catted in my terminal, which is green on black for 'default' text
+
+```lua
+local log = loginator:new({ 
+  name = "ExampleLogger",
+  level = "debug",
+  format = "a"
+})
+```
+
+[[images/ansi-loginator.png]]
+
+### Plaintext format
+
+This one opened in my default text editor (gedit as it turns out)
+
+```lua
+local log = loginator:new({ 
+  name = "ExampleLogger",
+  level = "debug",
+  format = "p"
+})
+```
+
+[[images/plaintext-loginator.png]]
