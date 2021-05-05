@@ -103,7 +103,7 @@ local log = loginator:new({
 })
 ```
 
-[[images/bade-olde-englishe-loggere.png]]
+[[images/colored-message-loginator.png]]
 
 ### Ansi text format
 
