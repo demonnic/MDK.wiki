@@ -79,6 +79,32 @@ local log = loginator:new({
 
 [[images/bogstandard-loginator.png]]
 
+### Bade Olde Englishe Loggere
+
+Prithee stay a while and listene, thate Ie mighte relate toe thee the Tales ofe Olde.
+
+```lua
+local log = loginator:new({ 
+  name = "ExampleLogger",
+  level = "debug",
+  entryTemplate = "In the Year of the Common Era |y, in the |M month on the |d day you stood upon the |c|l|r podium and spake thee: |t",
+})
+```
+
+[[images/bade-olde-englishe-loggere.png]]
+
+### Color the message, not the level
+
+```lua
+local log = loginator:new({ 
+  name = "ExampleLogger",
+  level = "debug",
+  entryTemplate = "|y-|M-|d |h:|m:|s.|x [|l] |c|t|r",
+})
+```
+
+[[images/bade-olde-englishe-loggere.png]]
+
 ### Ansi text format
 
 This is catted in my terminal, which is green on black for 'default' text
