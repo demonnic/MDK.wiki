@@ -66,7 +66,7 @@ cecho(testMaker:assemble())
 
 [[images/blueSep.png]]
 
-## How about a new table which has a title and no row separators
+### How about a new table which has a title and no row separators
 
 ```lua
 local TableMaker = require("MDK.ftext").TableMaker
