@@ -1,6 +1,6 @@
-## Or: How about we just show you how it works
+# Or: How about we just show you how it works
 
-### Create a basic starting table with default options
+## Create a basic starting table with default options
 
 ```lua
 local TableMaker = require("MDK.ftext").TableMaker
@@ -21,7 +21,7 @@ cecho(testMaker:assemble())
 
 Not bad for 8 lines of code, eh?
 
-### Let's replace that first column with one a little less wide to show word wrap
+## Let's replace that first column with one a little less wide to show word wrap
 
 ```lua
 testMaker:replaceColumn({name = "col1b", width = 10}, 1)
@@ -30,7 +30,7 @@ cecho(testMaker:assemble())
 
 [[images/replaceColumn1.png]]
 
-### Excellent! But those rows are all kind of samey looking, let's replace one
+## Excellent! But those rows are all kind of samey looking, let's replace one
 
 ```lua
 testMaker:replaceRow({"blah", "", "feh"},2)
@@ -39,7 +39,7 @@ cecho(testMaker:assemble())
 
 [[images/replaceRow2.png]]
 
-### Hmmm, let's see what it looks like without the column headers in place
+## Hmmm, let's see what it looks like without the column headers in place
 
 ```lua
 testMaker.printHeaders = false
@@ -48,7 +48,7 @@ cecho(testMaker:assemble())
 
 [[images/noHeaders.png]]
 
-### Alright. Now what if we made the outer frame red?
+## Alright. Now what if we made the outer frame red?
 
 ```lua
 testMaker.frameColor = "<red>"
@@ -57,7 +57,7 @@ cecho(testMaker:assemble())
 
 [[images/redFrame.png]]
 
-### And now the inner frame, let's make it blue
+## And now the inner frame, let's make it blue
 
 ```lua
 testMaker.separatorColor = "<blue>"
@@ -66,7 +66,7 @@ cecho(testMaker:assemble())
 
 [[images/blueSep.png]]
 
-### How about a new table which has a title and no row separators
+## How about a new table which has a title and no row separators
 
 ```lua
 local TableMaker = require("MDK.ftext").TableMaker
