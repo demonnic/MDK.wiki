@@ -1,4 +1,4 @@
-## Some conventions
+# Some conventions
 
 For each example below, I will send the same four log entries.
 
@@ -68,7 +68,6 @@ local log = loginator:new({
 ### Bog standard
 
 Level is set to debug so all the messages are written. Besides that and the name everything else is default. This is how I see myself using it most of the time, though probably at 'warn' level.
-
 
 ```lua
 local log = loginator:new({ 

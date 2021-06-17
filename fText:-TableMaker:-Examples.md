@@ -66,5 +66,28 @@ cecho(testMaker:assemble())
 
 [[images/blueSep.png]]
 
+## How about a new table which has a title and no row separators
+
+```lua
+local TableMaker = require("MDK.ftext").TableMaker
+
+testMaker = TableMaker:new({
+  title = "Test Table",
+  printTitle = true,
+  titleColor = "<red>",
+  printHeaders = false,
+  separateRows = false,
+})
+testMaker:addColumn({name = "col1", width = 15, textColor = "<orange>"})
+testMaker:addColumn({name = "col2", width = 20, textColor = "<green>"})
+testMaker:addColumn({name = "col3", width = 30, textColor = "<purple>"})
+testMaker:addRow({"row 1 col 1", "row 1 col 2", "row 1 col 3"})
+testMaker:addRow({"row 2 col 1", "row 2 col 2", "row 2 col 3"})
+testMaker:addRow({"row 3 col 1", "row 3 col 2", "row 3 col 3"})
+cecho(testMaker:assemble())
+```
+
+[[images/titledTable.png]]
+
 I hope you're starting to see the kinds of things you can do with this, and how it may make formatting large amounts of items for display on your miniconsoles or main console a bit easier.
 For further information on the options available, please see [[fText: TableMaker]]
