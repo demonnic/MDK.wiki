@@ -12,6 +12,8 @@
         * [Clickable Tables](./fText%3A-TableMaker%3A-Examples%3A-Clickable-Tables)
     * [TextFormatter](./fText%3A-TextFormatter)
       * [Examples](./fText%3A-TextFormatter%3A-Examples)
+  * [AliasMgr](./AliasMgr)
+    * [Examples](./AliasMgr%3A-Examples)
   * [GradientMaker](./GradientMaker)
     * [Examples](./GradientMaker%3A-Examples)
   * [LoggingConsole](./LoggingConsole)
