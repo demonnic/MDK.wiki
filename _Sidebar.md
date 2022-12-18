@@ -14,6 +14,8 @@
       * [Examples](./fText%3A-TextFormatter%3A-Examples)
   * [AliasMgr](./AliasMgr)
     * [Examples](./AliasMgr%3A-Examples)
+  * [Figlet](./Figlet)
+    * [Examples](./Figlet%3A-Examples)
   * [GradientMaker](./GradientMaker)
     * [Examples](./GradientMaker%3A-Examples)
   * [LoggingConsole](./LoggingConsole)
