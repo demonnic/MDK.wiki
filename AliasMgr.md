@@ -8,5 +8,5 @@ Much like the IDMgr in Mudlet which powers [registerNamedEventHandler](https://w
 
 ## How to AliasMgr?
 
-Check out the [API Docs](https://demonnic.github.io/mdk/current/classes/aliasmgr.html)
+Check out the [API Docs](https://demonnic.github.io/mdk/current/classes/aliasmgr.html) \
 How about [[AliasMgr: Examples]]

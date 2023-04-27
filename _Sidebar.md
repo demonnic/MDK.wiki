@@ -28,6 +28,8 @@
     * [Examples](./SelfUpdatingGauge%3A-Examples)
   * [SortBox](./SortBox)
     * [Examples](./SortBox%3A-Examples)
+  * [SpinBox](./SpinBox)
+    * [Examples](./SpinBox%3A-Examples)
   * [TextGauge](./TextGauge)
     * [Examples](./TextGauge%3A-Examples)
   * [TimerGauge](./TimerGauge)
