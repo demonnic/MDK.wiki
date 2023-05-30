@@ -24,6 +24,8 @@
   * [MasterMindSolver](./MasterMindSolver)
     * [Benchmarks](./MasterMindSolver%3A-Benchmarks)
     * [Examples](./MasterMindSolver%3A-Examples)
+  * [Revisionator](./Revisionator)
+    * [Examples](./Revisionator%3A-Examples)
   * [SelfUpdatingGauge](./SelfUpdatingGauge)
     * [Examples](./SelfUpdatingGauge%3A-Examples)
   * [SortBox](./SortBox)
